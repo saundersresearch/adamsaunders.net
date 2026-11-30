@@ -1,97 +1,97 @@
 ---
 my.vanderbilt.edu:
   state: unsupported
-  attempts: 256
-  last_checked: '2026-11-29 00:55:10 -0600'
+  attempts: 257
+  last_checked: '2026-11-30 01:41:10 -0600'
 www.zacharylipton.com:
   state: unsupported
-  attempts: 256
-  last_checked: '2026-11-29 00:55:10 -0600'
+  attempts: 257
+  last_checked: '2026-11-30 01:41:11 -0600'
 www.vanderbilt.edu:
   state: unsupported
-  attempts: 256
-  last_checked: '2026-11-29 00:55:11 -0600'
+  attempts: 257
+  last_checked: '2026-11-30 01:41:11 -0600'
 img.youtube.com:
   state: unsupported
-  attempts: 256
-  last_checked: '2026-11-29 00:55:11 -0600'
+  attempts: 257
+  last_checked: '2026-11-30 01:41:11 -0600'
 www.youtube.com:
   state: unsupported
-  attempts: 256
-  last_checked: '2026-11-29 00:55:12 -0600'
+  attempts: 257
+  last_checked: '2026-11-30 01:41:12 -0600'
 ecommons.udayton.edu:
   state: unsupported
-  attempts: 256
-  last_checked: '2026-11-29 00:55:12 -0600'
+  attempts: 257
+  last_checked: '2026-11-30 01:41:12 -0600'
 doi.org:
   state: unsupported
-  attempts: 256
-  last_checked: '2026-11-29 00:55:13 -0600'
+  attempts: 257
+  last_checked: '2026-11-30 01:41:13 -0600'
 github.com:
   state: unsupported
-  attempts: 256
-  last_checked: '2026-11-29 00:55:14 -0600'
+  attempts: 257
+  last_checked: '2026-11-30 01:41:14 -0600'
 en.wikipedia.org:
   state: unsupported
-  attempts: 251
-  last_checked: '2026-11-29 00:55:14 -0600'
+  attempts: 252
+  last_checked: '2026-11-30 01:41:14 -0600'
 www.forbes.com:
   state: unsupported
-  attempts: 251
-  last_checked: '2026-11-29 00:55:14 -0600'
+  attempts: 252
+  last_checked: '2026-11-30 01:41:14 -0600'
 keepassxc.org:
   state: unsupported
-  attempts: 251
-  last_checked: '2026-11-29 00:55:14 -0600'
+  attempts: 252
+  last_checked: '2026-11-30 01:41:14 -0600'
 udayton.edu:
   state: unsupported
-  attempts: 237
-  last_checked: '2026-11-29 00:55:16 -0600'
+  attempts: 238
+  last_checked: '2026-11-30 01:41:16 -0600'
 youtu.be:
   state: unsupported
-  attempts: 237
-  last_checked: '2026-11-29 00:55:17 -0600'
+  attempts: 238
+  last_checked: '2026-11-30 01:41:17 -0600'
 journal.bit.edu.cn:
   state: unsupported
-  attempts: 237
-  last_checked: '2026-11-29 00:55:21 -0600'
+  attempts: 238
+  last_checked: '2026-11-30 01:41:19 -0600'
 adventofcode.com:
   state: unsupported
-  attempts: 232
-  last_checked: '2026-11-29 00:55:21 -0600'
+  attempts: 233
+  last_checked: '2026-11-30 01:41:20 -0600'
 aboutideasnow.com:
   state: unsupported
-  attempts: 210
-  last_checked: '2026-11-29 00:55:23 -0600'
+  attempts: 211
+  last_checked: '2026-11-30 01:41:21 -0600'
 bsky.app:
   state: unsupported
-  attempts: 191
-  last_checked: '2026-11-29 00:55:23 -0600'
+  attempts: 192
+  last_checked: '2026-11-30 01:41:21 -0600'
 webmention.rocks:
   state: error
-  attempts: 155
-  last_checked: '2026-11-29 00:55:31 -0600'
+  attempts: 156
+  last_checked: '2026-11-30 01:41:27 -0600'
 google.com:
   state: unsupported
-  attempts: 155
-  last_checked: '2026-11-29 00:55:31 -0600'
+  attempts: 156
+  last_checked: '2026-11-30 01:41:27 -0600'
 adamsaunders.net:
   state: unsupported
-  attempts: 155
-  last_checked: '2026-11-29 00:55:31 -0600'
+  attempts: 156
+  last_checked: '2026-11-30 01:41:28 -0600'
 arxiv.org:
   state: unsupported
-  attempts: 154
-  last_checked: '2026-11-29 00:55:31 -0600'
+  attempts: 155
+  last_checked: '2026-11-30 01:41:28 -0600'
 kill-the-newsletter.com:
   state: unsupported
-  attempts: 148
-  last_checked: '2026-11-29 00:55:32 -0600'
+  attempts: 149
+  last_checked: '2026-11-30 01:41:29 -0600'
 male-cns.janelia.org:
   state: unsupported
-  attempts: 50
-  last_checked: '2026-11-29 00:55:33 -0600'
+  attempts: 51
+  last_checked: '2026-11-30 01:41:29 -0600'
 x.com:
   state: unsupported
-  attempts: 50
-  last_checked: '2026-11-29 00:55:34 -0600'
+  attempts: 51
+  last_checked: '2026-11-30 01:41:30 -0600'
