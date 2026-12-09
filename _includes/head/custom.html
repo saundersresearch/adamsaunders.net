@@ -27,3 +27,7 @@
 
 {% webmentions_head %}
 <!-- end custom head snippets -->
+
+{% if page.bridgy_fed %}
+{% include bridgy_fed.html %}
+{% endif %}

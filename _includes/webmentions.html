@@ -1,26 +1,4 @@
-<span class="page__webmentions">
-
-  <h4 class = "webmentions__title">Webmentions: </h4>
-
-  <h5 class = "webmention__title">Likes</h5>
-  {% webmention_likes page.url %}
-
-  <h5 class = "webmention__title">Reposts</h5>
-  {% webmention_reposts page.url %}
-  
-  <h5 class = "webmention__title">Other</h5>
-  {% webmentions page.url links posts replies %}
-
-  <span class = "page__meta">
-    <form class="btn btn--primary btn--large" method="get" action="https://quill.p3k.io/">
-      <input type="hidden" name="dontask" value="1">
-      <input type="hidden" name="reply" value="{{ page.url | absolute_url }}">
-      <input type="hidden" name="me" value="https://commentpara.de">
-      <button type="submit" value="Reply via commentpara.de" style="all:unset; cursor:pointer;">Reply via commentpara.de</button>
-    </form>
-  </span>
-
-</span>
-
-<script src="/assets/js/JekyllWebmentionIO.js" async></script>
-{% webmentions_js %}
+<div class="page__webmentions">
+  <div data-webmention-target="{{ page.url | relative_url | prepend: site.url }}"></div>
+  <script src="https://webmention.io/js/webmention-render.js" defer></script>
+</div>

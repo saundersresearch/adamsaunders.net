@@ -75,23 +75,17 @@ layout: default
             <data class="p-bridgy-omit-link" value="{{ page.bridgy-omit-link }}"></data>
             {% endif %}
 
-            {% for syndication_url in page.syndication %}
-
-            <div class="page__date small">Syndicated to <a rel="syndication" class="u-syndication" href="{{ syndication_url }}">{{ syndication_url }}</a></div>
-
-            {% endfor %}
-
         </footer>
+
+        {% include reply.html %}
+
         </article>
+
 
         {% if page.webmentions %}
         {% include webmentions.html %}
         {% endif %}
-        {% if page.bridgy_fed %}
-        {% include bridgy_fed.html %}
-        {% endif %}
         {% if page.share %}{% include social-share.html %}{% endif %}
-
 
         {% include post_pagination.html %}
         </div>

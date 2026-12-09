@@ -1685,5 +1685,34 @@
 "/notes/2026/10/20/1792552635/": {}
 "/notes/2026/10/28/1793198615/": {}
 "/notes/2026/12/08/1796763932/": {}
-"/notes/2026/12/08/1796785347/": {}
+"/notes/2026/12/08/1796785347/":
+  '2062827':
+    id: '2062827'
+    uri: https://bsky.app/profile/adamsaunders.net/post/3n47fj7fs2p2m
+    source: false
+    pubdate: 2026-12-08 21:12:11.000000000 -06:00
+    raw:
+      source: https://brid.gy/comment/bluesky/did:plc:betxd4ieuf6y5ativp7aiz3w/at%253A%252F%252Fdid%253Aplc%253Abetxd4ieuf6y5ativp7aiz3w%252Fapp.bsky.feed.post%252F3n47euayfh42n/at%253A%252F%252Fdid%253Aplc%253Abetxd4ieuf6y5ativp7aiz3w%252Fapp.bsky.feed.post%252F3n47fj7fs2p2m
+      verified: true
+      verified_date: '2026-12-09T19:54:13+00:00'
+      id: 2062827
+      private: false
+      data:
+        author: &54
+          name: Adam Saunders
+          url: https://bsky.app/profile/adamsaunders.net
+          photo: https://cdn.bsky.app/img/avatar/plain/did:plc:betxd4ieuf6y5ativp7aiz3w/bafkreigqmq2fnyai2nrsw3zp7gvalekecaz6t4vhyf3mfpfvufsjqa5xw4
+        url: https://bsky.app/profile/adamsaunders.net/post/3n47fj7fs2p2m
+        name:
+        content: Thanks to <a href="https://bsky.app/profile/did:plc:v6f73g5pvdk3keqaakstscqe">@ciccarello.me</a>
+          for the inspiration!
+        published: '2026-12-09T03:12:11+00:00'
+        published_ts: 1796785931
+      activity:
+        type: reply
+      target: https://adamsaunders.net/notes/2026/12/08/1796785347/
+    author: *54
+    type: reply
+    content: Thanks to <a href="https://bsky.app/profile/did:plc:v6f73g5pvdk3keqaakstscqe">@ciccarello.me</a>
+      for the inspiration!
 "/notes/2026/12/08/1796785931/": {}
