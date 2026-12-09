@@ -45,19 +45,6 @@ include:
   - .well-known
   - _redirects
 
-# # Plugins (previously gems:)
-# plugins:
-#   - jekyll-paginate
-#   - jekyll-sitemap
-#   - jekyll-gist
-#   - jekyll-feed
-#   - jemoji
-#   - jekyll-include-cache
-#   - jekyll-remote-theme
-#   - jekyll-webmention_io
-#   - jekyll-redirect-from
-#   - minimal-mistakes-jekyll
-
 author:
   name   : "Adam Saunders"
   avatar : "/assets/images/headshot_square.jpg"
