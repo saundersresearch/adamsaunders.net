@@ -20,7 +20,7 @@ feature_row:
     url: /about/
     btn_label: "Learn more"
     btn_class: "btn--info"
-  - image_path: /assets/images/journal_headers/mp2rage_t1map_small.png
+  - image_path: /assets/images/journal_headers/mp2rage_t1map_small_white.png
     alt: "quantitative T1 map of brain"
     title: "My Research"
     excerpt: "My research focuses on using AI to estimate missing information from MRI."

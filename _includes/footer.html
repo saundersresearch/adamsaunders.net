@@ -23,5 +23,22 @@
 </div>
 {% endif %}
 
+
+<div id="snowfall"></div>
+<style>
+  #snowfall {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: -1;
+  }
+</style>
+<script src="https://cdn.jsdelivr.net/npm/@erikwatson/snowfall@4.5.3/dist/index.umd.min.js"></script>
+<script>
+  snowfall.start({
+    layers: [{color: "#8d90b7"}]
+  })
+</script>
+
 <div class="page__footer-copyright">&copy; {% assign site_time = site.time | date: '%Y' %}{% if site.footer.since and site_time != site.footer.since %}{{ site.footer.since }} - {% endif %}{{ site_time }} <a href="{{ site.copyright_url | default: site.url }}">{{ site.copyright | default: site.title | escape_once | strip }}</a>. Content licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. {{ site.data.ui-text[site.locale].powered_by | default: "Powered by" }} <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>. Icons from <a href="https://fontawesome.com">Font Awesome</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</a>) and <a href="https://jpswalsh.github.io/academicons/">Academicons</a> (<a href="https://openfontlicense.org/open-font-license-official-text/">SIL OFL 1.1</a>).</div>
 

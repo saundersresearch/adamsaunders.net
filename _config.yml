@@ -26,7 +26,7 @@ bluesky_username: adamsaunders.net
 github_username: saundersresearch
 linkedin_username: adamsaunders97
 repository: saundersresearch/saundersresearch.github.io
-minimal_mistakes_skin: default
+minimal_mistakes_skin: dark
 search: true
 url: https://adamsaunders.net
 
@@ -45,18 +45,18 @@ include:
   - .well-known
   - _redirects
 
-# Plugins (previously gems:)
-plugins:
-  - jekyll-paginate
-  - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
-  - jemoji
-  - jekyll-include-cache
-  - jekyll-remote-theme
-  - jekyll-webmention_io
-  - jekyll-redirect-from
-  - minimal-mistakes-jekyll
+# # Plugins (previously gems:)
+# plugins:
+#   - jekyll-paginate
+#   - jekyll-sitemap
+#   - jekyll-gist
+#   - jekyll-feed
+#   - jemoji
+#   - jekyll-include-cache
+#   - jekyll-remote-theme
+#   - jekyll-webmention_io
+#   - jekyll-redirect-from
+#   - minimal-mistakes-jekyll
 
 author:
   name   : "Adam Saunders"
