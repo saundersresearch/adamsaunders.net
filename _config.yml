@@ -25,6 +25,7 @@ twitter_username: AdamSaunders97
 bluesky_username: adamsaunders.net
 github_username: saundersresearch
 linkedin_username: adamsaunders97
+mastodon_instance: indieweb.social
 repository: saundersresearch/saundersresearch.github.io
 minimal_mistakes_skin: dark
 search: true
