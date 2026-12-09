@@ -77,12 +77,14 @@ layout: default
 
         </footer>
 
+        {% if page.collection %}
         {% include reply.html %}
+        {% endif %}
 
         </article>
 
 
-        {% if page.webmentions %}
+        {% if page.webmentions and page.collection %}
         {% include webmentions.html %}
         {% endif %}
         {% if page.share %}{% include social-share.html %}{% endif %}
