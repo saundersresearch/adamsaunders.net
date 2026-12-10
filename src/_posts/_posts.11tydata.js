@@ -1,6 +1,7 @@
 // Replaces the Jekyll `defaults:` (scope: type: posts) and `permalink:` settings.
 import { firstParagraph } from "../../lib/markdown.js";
 import { datedPermalink, titleFromFilename, asList } from "../../lib/permalinks.js";
+import { references } from "../../lib/references.js";
 
 export default {
   permalink: datedPermalink("/posts"), // /posts/:year/:month/:day/:title/
@@ -16,6 +17,7 @@ export default {
   collection: "posts", // Jekyll's page.collection (the reply form and webmentions only show for collection documents)
   siblings_collection: "posts", // used by post_pagination.html (Jekyll's page.previous / page.next)
   eleventyComputed: {
+    references,
     title: (data) => data.title || titleFromFilename(data), // `data.title` is "" when unset
     // Jekyll falls back to the first paragraph when no excerpt is given
     excerpt: (data) => data.excerpt || firstParagraph(data.page.rawInput),
