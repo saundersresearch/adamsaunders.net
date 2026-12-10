@@ -75,6 +75,10 @@ social:
     - https://www.linkedin.com/in/adamsaunders97
 lunr:
   search_within_pages: true
+
+# Add snow toggle in title
+snow: true
+
 # Outgoing webmention / syndication targets (was `webmentions:` in the Jekyll
 # _config.yml for jekyll-webmention_io). Used by `syndicate_to:` in the layouts and
 # by scripts/send-webmentions.mjs, which stores each endpoint's response under

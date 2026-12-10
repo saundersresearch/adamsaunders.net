@@ -23,7 +23,7 @@
 </div>
 {% endif %}
 
-
+{% if site.snow == true %}
 <div id="snowfall"></div>
 <style>
   #snowfall {
@@ -35,10 +35,24 @@
 </style>
 <script src="https://cdn.jsdelivr.net/npm/@erikwatson/snowfall@4.5.3/dist/index.umd.min.js"></script>
 <script>
-  snowfall.start({
-    layers: [{color: "#8d90b7"}]
-  })
+  const snowToggle = document.getElementById('snow-toggle');
+
+  function updateSnow() {
+    localStorage.setItem('snow', snowToggle.checked ? 'on' : 'off');
+    if (snowToggle.checked) {
+      snowfall.start({
+        layers: [{color: "#8d90b7"}]
+      });
+    } else {
+      snowfall.stop();
+    }
+  }
+
+  snowToggle.checked = localStorage.getItem('snow') !== 'off';
+  snowToggle.addEventListener('change', updateSnow);
+  updateSnow();
 </script>
+{% endif %}
 
 <div class="page__footer-copyright">&copy; {% assign site_time = "now" | date: '%Y' %}{% if site.footer.since and site_time != site.footer.since %}{{ site.footer.since }} - {% endif %}{{ site_time }} <a href="{{ site.copyright_url | default: site.url }}">{{ site.copyright | default: site.title | escape_once | strip }}</a>. Content licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. {{ ui-text[site.locale].powered_by | default: "Powered by" }} <a href="https://www.11ty.dev/" rel="nofollow">11ty</a> and based on <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>. Icons from <a href="https://fontawesome.com">Font Awesome</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</a>) and <a href="https://jpswalsh.github.io/academicons/">Academicons</a> (<a href="https://openfontlicense.org/open-font-license-official-text/">SIL OFL 1.1</a>).</div>
 

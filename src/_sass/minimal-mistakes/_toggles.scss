@@ -1,0 +1,102 @@
+/* ==========================================================================
+   TOGGLE SWITCHES
+   ========================================================================== */
+
+$toggle-height: 1.25em !default;
+$toggle-width: 2.5em !default;
+$toggle-gap: 0.1875em !default; // space between the thumb and the track
+$toggle-off-color: mix($text-color, $background-color, 60%) !default;
+$toggle-on-color: $primary-color !default;
+$toggle-thumb-color: $background-color !default;
+
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  margin-bottom: 0.25em;
+  font-family: $sans-serif;
+
+  &--small {
+    font-size: $type-size-6;
+  }
+
+  /* label on the left, switch on the right */
+  &--reverse {
+    flex-direction: row-reverse;
+  }
+}
+
+/* [type] is needed to override the theme's checkbox styles */
+.toggle__input[type="checkbox"] {
+  -webkit-appearance: none;
+  appearance: none;
+  flex: none;
+  position: relative;
+  width: $toggle-width;
+  height: $toggle-height;
+  margin: 0;
+  font-size: 1em;
+  background-color: $toggle-off-color;
+  border: 0;
+  border-radius: $border-radius;
+  transition: $global-transition;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: $toggle-gap;
+    inset-inline-start: $toggle-gap;
+    width: $toggle-height - $toggle-gap * 2;
+    height: $toggle-height - $toggle-gap * 2;
+    background-color: $toggle-thumb-color;
+    border-radius: $border-radius * 0.5;
+    transition: $global-transition;
+  }
+
+  &:checked {
+    background-color: $toggle-on-color;
+
+    &::before {
+      inset-inline-start: $toggle-width - $toggle-height + $toggle-gap;
+    }
+  }
+
+  &:hover:not(:disabled) {
+    background-color: mix(#000, $toggle-off-color, 20%);
+  }
+
+  &:checked:hover:not(:disabled) {
+    background-color: mix(#000, $toggle-on-color, 20%);
+  }
+
+  &:focus-visible {
+    outline: 2px solid $focus-color;
+    outline-offset: 2px;
+  }
+
+  &:disabled + .toggle__label {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    &,
+    &::before {
+      transition: none;
+    }
+  }
+
+  /* Windows high contrast mode */
+  @media (forced-colors: active) {
+    border: 1px solid ButtonText;
+
+    &::before {
+      background-color: ButtonText;
+      forced-color-adjust: none;
+    }
+
+    &:checked::before {
+      background-color: Highlight;
+    }
+  }
+}

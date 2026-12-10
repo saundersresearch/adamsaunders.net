@@ -12,6 +12,12 @@
           {{ site.masthead_title | default: site.title | escape_once | strip }}
           {% if site.subtitle %}<span class="site-subtitle">{{ site.subtitle | escape_once | strip }}</span>{% endif %}
         </a>
+        {% if site.snow == true %}
+          <label class="toggle">
+            <input type="checkbox" class="toggle__input" role="switch" id="snow-toggle" checked> 
+            <span class="toggle__label"><i class="fa-regular fa-snowflake"></i></span>
+          </label>
+        {% endif %}
         <ul class="visible-links">
           {%- for link in navigation.main -%}
             <li class="masthead__menu-item">
