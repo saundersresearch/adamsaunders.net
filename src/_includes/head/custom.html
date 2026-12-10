@@ -9,8 +9,10 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16x16.png">
 <link rel="manifest" href="/assets/images/site.webmanifest">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-{% if site_standard_document %}
-<link rel="site.standard.document" href="{{site_standard_document}}" />
+{% assign post_url = site.url | append: page.url %}
+{% assign at_uri = site_standard_document | default: standardSite[post_url] %}
+{% if at_uri %}
+<link rel="site.standard.document" href="{{ at_uri }}">
 {% endif %}
 
 {% if css %}

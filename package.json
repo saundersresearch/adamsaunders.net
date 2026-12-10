@@ -12,6 +12,7 @@
     "css": "sass --load-path=src/_sass --style=compressed --no-source-map --quiet src/_sass/main.scss src/assets/css/main.css",
     "build": "npm run css && eleventy",
     "start": "npm run css && eleventy --serve",
+    "standard-site:fetch": "node scripts/fetch-standard-site.mjs",
     "webmention:send": "node scripts/send-webmentions.mjs"
   },
   "devDependencies": {

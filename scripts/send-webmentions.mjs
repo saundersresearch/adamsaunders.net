@@ -44,7 +44,7 @@ const pages = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>(?:\s*<lastmod>([^<]+)<\/
   .filter(({ url }) => !ONLY || url === ONLY);
 
 const entryFor = (source, target) => (ledger[source] ??= []).find((e) => e.target === target);
-const alreadyDone = (e) => e && (e.status < 400 || e.migrated || e.attempts >= MAX_ATTEMPTS);
+const alreadyDone = (e) => e && ((e.status >= 200 && e.status < 400) || e.migrated || e.attempts >= MAX_ATTEMPTS);
 
 // `$.a.b` -> value (the only JSONPath form used in site.yml)
 const jsonPath = (obj, expr) => expr.replace(/^\$\.?/, "").split(".").filter(Boolean).reduce((o, k) => o?.[k], obj);

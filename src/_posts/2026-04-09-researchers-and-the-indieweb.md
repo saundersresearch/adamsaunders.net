@@ -12,7 +12,6 @@ syndicate_to:
 photo:
 - url: /assets/images/notes/indiewebcamp-logo-lockup-color-1x.png.png
   alt: "IndieWebCamp logo"
-site_standard_document: "at://did:plc:276x53foegyib4vlciyn3kd3/site.standard.document/3mjawh6ga6pl2"
 ---
 
 When I first applied to PhD programs, I emailed a professor who wanted a link to a personal website instead of a traditional CV. So, I put together this site. Personal websites for researchers have been around for decades, and it's a great way to showcase your research independent of your institution. Today, though, our academic identities are at risk of being fragmented across different sites, publishers, and tools. There's GitHub for tracking your open source code contributions, Web of Science for marking down peer reviews, and sites like Google Scholar and Scopus that index your publications.
