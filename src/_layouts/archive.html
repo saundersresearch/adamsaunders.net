@@ -1,0 +1,27 @@
+---
+layout: default
+---
+{%- assign locale = locale | default: layout.locale | default: site.locale %}
+
+{% if header.overlay_color or header.overlay_image or header.image %}
+  {% include page__hero.html locale=locale %}
+{% elsif header.video.id and header.video.provider %}
+  {% include page__hero_video.html %}
+{% endif %}
+
+{% if page.url != "/" and site.breadcrumbs %}
+  {% unless paginator %}
+    {% include breadcrumbs.html locale=locale %}
+  {% endunless %}
+{% endif %}
+
+<div id="main" role="main">
+  {% include sidebar.html locale=locale %}
+
+  <div class="archive">
+    {% unless header.overlay_color or header.overlay_image %}
+      <h1 id="page-title" class="page__title"{% if locale %} lang="{{ locale }}"{% endif %}>{{ title }}</h1>
+    {% endunless %}
+    {{ content }}
+  </div>
+</div>

@@ -1,0 +1,1 @@
+{%- comment -%}Replaces strftime %Z (LiquidJS prints the IANA zone name, Ruby printed the abbreviation){%- endcomment -%}{%- assign tz_offset = include.date | date: "%z" -%}{%- if tz_offset == "-0600" -%}CST{%- elsif tz_offset == "-0500" -%}CDT{%- endif -%}

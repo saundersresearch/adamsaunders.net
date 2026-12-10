@@ -1,0 +1,207 @@
+/* Compact webmentions layout */
+
+.page__webmentions {
+  margin-top: 0.5em;
+  // border-top: 1px solid $border-color;
+  @include breakpoint(max-width $small) {
+    .btn span {
+      border: 0;
+      clip: rect(0 0 0 0);
+      height: 1px;
+      margin: -1px;
+      overflow: hidden;
+      padding: 0;
+      position: absolute;
+      width: 1px;
+    }
+  }
+}
+
+.page {
+  .page__webmentions {
+      position: relative;
+      float: inline-start;
+      margin-inline: 0;
+      width: 100%;
+      clear: both;
+    }
+}
+
+.webmentions__title {
+  border: none;
+  margin-bottom: 10px;
+  font-size: $type-size-6;
+  text-transform: uppercase;
+  margin-top: 0.5em;
+  padding-top: 0.5em;
+}
+
+.webmention__title {
+  border: none;
+  margin-top: 0.5em;
+  padding-top: 0.5em; 
+  margin-bottom: 10px;
+  font-size: $type-size-6;
+  text-transform: uppercase;
+}
+
+.webmentions--likes .webmentions__list {
+  display: flex;
+}
+
+.webmentions--reposts .webmentions__list {
+  display: flex;
+}
+
+.webmentions__list {
+  border: none;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.webmentions__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  margin-bottom: 0.4rem;
+  padding: 0.4rem;
+}
+
+.webmentions__item:last-child {
+  border-bottom: none;
+  border: none;
+}
+
+.webmention__author__photo {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.webmention__content {
+  font-size: 0.8rem;
+  color: var(--text-color, #444);
+  line-height: 1.3;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 5; /* ~50–100 words depending on line length */
+  -webkit-box-orient: vertical;
+}
+
+.webmention__meta {
+  font-size: 0.8rem;
+  color: #888;
+  margin-top: 0.15rem;
+}
+
+.page__photo {
+  margin: 1rem auto;
+  display: block;
+}
+
+.webmentions {
+  margin: 2rem 0;
+    margin-top: 2rem;
+    margin-right: 0px;
+    margin-bottom: 0rem;
+    margin-left: 0px;
+  font-size: .95rem;
+  line-height: 1.5;
+}
+
+/* Reply section */
+
+.page__reply {
+  margin-top: 2em;
+  padding-top: 1em;
+  clear: both;
+
+  .page__reply-title {
+    margin: 0 0 1em;
+    padding: 0;
+    border: none;
+    font-size: $type-size-6;
+    text-transform: uppercase;
+  }
+
+  .reply__option {
+    margin-bottom: 1em;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+
+    label {
+      display: block;
+      font-size: $type-size-6;
+      font-weight: bold;
+      margin-bottom: 0.4em;
+    }
+
+    small {
+      display: block;
+      font-size: $type-size-7;
+      color: $muted-text-color;
+      line-height: 1.4;
+      margin-top: 0.4em;
+    }
+  }
+
+  .reply__form {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5em;
+    margin: 10px;
+    padding: 0;
+
+    input[type="url"] {
+      flex: 1;
+      width: auto;
+      min-width: 0;
+      margin: 0;
+      padding: 0.5em;
+      font-size: $type-size-6;
+      border: 1px solid $border-color;
+      border-radius: $border-radius;
+    }
+
+    .btn {
+      margin: 0;
+      white-space: nowrap;
+    }
+  }
+
+  @include breakpoint(max-width $small) {
+    .reply__form {
+      align-items: stretch;
+      flex-direction: column;
+
+      input[type="url"] {
+        width: 100%;
+      }
+    }
+  }
+
+  .reply__links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5em;
+  margin-top: 0.5em;
+
+  .reply__form {
+    background: transparent;
+    margin: 0;
+    padding: 0;
+    border: none;
+  }
+
+  .btn {
+    margin: 0;
+    white-space: nowrap;
+  }
+}
+}
