@@ -1122,5 +1122,19 @@
       "status": null,
       "migrated": true
     }
+  ],
+  "https://adamsaunders.net/notes/2026/12/08/1796763932/": [
+    {
+      "target": "https://jlopes.eu/blog/between-silos-and-gardens/",
+      "status": 201,
+      "sent": "2026-12-10T03:46:59.793Z"
+    }
+  ],
+  "https://adamsaunders.net/posts/": [
+    {
+      "target": "https://mademistakes.com/work/jekyll-themes/minimal-mistakes/",
+      "status": 201,
+      "sent": "2026-12-10T03:47:06.206Z"
+    }
   ]
 }
