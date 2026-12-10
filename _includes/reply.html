@@ -90,6 +90,13 @@
 
       {% endfor %}
 
+      {% if page.syndicate_to contains "bridgy_fed" %}
+      <small>
+        This post is also available directly on the Fediverse. 
+        Search for <a href="https://fed.brid.gy/r/{{ canonical | escape }}" target="_blank" rel="noopener noreferrer">this URL</a> on your client.
+      </small>
+      {% endif %}
+
     </div>
   </div>
 </div>
