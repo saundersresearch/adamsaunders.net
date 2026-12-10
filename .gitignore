@@ -1,9 +1,5 @@
-.sass-cache
-.jekyll-metadata
-.bundle
-Gemfile.lock
-vendor/
-.DS_Store
-
+node_modules/
 _site/
-.jekyll-cache/
+.cache/
+.DS_Store
+src/assets/css/main.css
