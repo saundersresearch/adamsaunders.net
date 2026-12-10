@@ -1,0 +1,47 @@
+---
+layout: default
+---
+
+{% if header.overlay_color or header.overlay_image or header.image %}
+  {% include page__hero_splash.html %}
+{% elsif header.video.id and header.video.provider %}
+  {% include page__hero_video.html %}
+{% endif %}
+
+<div id="main" role="main">
+  <article class="splash" itemscope itemtype="https://schema.org/CreativeWork">
+    {% if splash_title %}<meta itemprop="headline" content="{{ excerpt | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
+    {% if excerpt %}<meta itemprop="description" content="{{ excerpt | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
+    {% if date %}<meta itemprop="datePublished" content="{{ page.date | date_to_xmlschema }}">{% endif %}
+    {% if last_modified_at %}<meta itemprop="dateModified" content="{{ last_modified_at | date_to_xmlschema }}">{% endif %}
+
+    <section class="page__content" itemprop="text">
+      {{ content }}
+
+      {% include home-custom.html %}
+    </section>
+  </article>
+
+  {% include sidebar.html %}
+
+  <article class="page">
+    <div class="page__inner-wrap">
+        <h3 class="archive__subtitle">{{ ui-text[site.locale].recent_posts | default: "Recent Posts" }}</h3>
+        
+        {% if paginator %}
+        {% assign posts = paginator.posts %}
+        {% else %}
+        {% assign posts = collections.posts %}
+        {% endif %}
+        
+        {% assign entries_layout = entries_layout | default: 'list' %}
+        <div class="entries-{{ entries_layout }}">
+        {% for post in posts %}
+            {% include archive-single.html type=entries_layout %}
+        {% endfor %}
+        </div>
+    </div>
+  </article>
+
+  {% include paginator.html %}
+</div>

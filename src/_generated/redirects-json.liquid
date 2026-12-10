@@ -1,0 +1,4 @@
+---
+permalink: /redirects.json
+---
+{%- assign first = true -%}{{ "{" }}{%- for r in collections.redirects -%}{%- if first == false -%},{%- endif -%}"{{ r.from }}":"{{ r.to }}"{%- assign first = false -%}{%- endfor -%}{{ "}" }}

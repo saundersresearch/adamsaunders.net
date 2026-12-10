@@ -1,0 +1,32 @@
+---
+permalink: /sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- assign notes_asc = collections.notes | reverse -%}
+{%- assign posts_asc = collections.posts | reverse -%}
+{%- for doc in notes_asc %}
+<url>
+<loc>{{ doc.url | absoluteUrl: site.url | xml_escape }}</loc>
+<lastmod>{{ doc.date | date_to_xmlschema }}</lastmod>
+</url>
+{%- endfor %}
+{%- for doc in posts_asc %}
+<url>
+<loc>{{ doc.url | absoluteUrl: site.url | xml_escape }}</loc>
+<lastmod>{{ doc.date | date_to_xmlschema }}</lastmod>
+</url>
+{%- endfor %}
+{%- assign sitemap_pages = collections.htmlPages | where_exp: "doc", "doc.sitemap != false" | where_exp: "doc", "doc.url != '/404.html'" %}
+{%- for doc in sitemap_pages %}
+<url>
+<loc>{{ doc.url | absoluteUrl: site.url | xml_escape }}</loc>
+</url>
+{%- endfor %}
+{%- for file in staticFiles %}
+<url>
+<loc>{{ file.path | absoluteUrl: site.url | xml_escape }}</loc>
+<lastmod>{{ file.modified | date_to_xmlschema }}</lastmod>
+</url>
+{%- endfor %}
+</urlset>

@@ -1,0 +1,102 @@
+{% assign canonical = page.url | url | prepend: site.url %}
+{% assign mastodon_instance = site.mastodon_instance %}
+
+<div class="page__reply">
+  <h4 class="page__reply-title">Reply:</h4>
+
+  <div class="reply__option">
+    <small>Already published a response on your own website? Enter its URL:</small>
+
+    <form class="reply__form" method="post" action="https://webmention.io/adamsaunders.net/webmention">
+      <input type="url"
+             id="webmention-source"
+             name="source"
+             placeholder="https://example.com/post"
+             aria-label="Response URL"
+             required>
+
+      <input type="hidden" name="target" value="{{ canonical }}">
+
+      <button class="btn btn--primary btn--small" type="submit">
+        Send Webmention
+      </button>
+    </form>
+  </div>
+
+  <div class="reply__option">
+    <small>Reply without a website or reply to this post on other platforms:</small>
+
+    <div class="reply__links">
+
+      <form class="reply__form" method="get" action="https://quill.p3k.io/">
+        <input type="hidden" name="dontask" value="1">
+        <input type="hidden" name="reply" value="{{ canonical }}">
+        <input type="hidden" name="me" value="https://commentpara.de">
+
+        <button class="btn btn--primary btn--small" type="submit">
+          <i class="fas fa-fw fa-comment" aria-hidden="true"></i>
+          Comment
+        </button>
+      </form>
+
+      {% for syndication_url in syndication %}
+
+        {% assign domain = syndication_url | split: "/" | slice: 2 | first %}
+
+        {% if domain == "bsky.app" %}
+          {% assign platform = "Bluesky" %}
+          {% assign icon = "fab fa-fw fa-bluesky" %}
+          {% assign btn_class = "btn--bluesky" %}
+
+        {% elsif domain contains "mastodon" or domain == mastodon_instance %}
+          {% assign platform = "Mastodon" %}
+          {% assign icon = "fab fa-fw fa-mastodon" %}
+          {% assign btn_class = "btn--mastodon" %}
+
+        {% elsif domain contains "linkedin.com" %}
+          {% assign platform = "LinkedIn" %}
+          {% assign icon = "fab fa-fw fa-linkedin" %}
+          {% assign btn_class = "btn--linkedin" %}
+
+        {% elsif domain == "twitter.com" or domain == "x.com" %}
+          {% assign platform = "Twitter" %}
+          {% assign icon = "fab fa-fw fa-twitter" %}
+          {% assign btn_class = "btn--twitter" %}
+
+        {% elsif domain contains "facebook.com" %}
+          {% assign platform = "Facebook" %}
+          {% assign icon = "fab fa-fw fa-facebook" %}
+          {% assign btn_class = "btn--facebook" %}
+
+        {% elsif domain contains "threads.net" or domain contains "threads.com" %}
+          {% assign platform = "Threads" %}
+          {% assign icon = "fab fa-fw fa-threads" %}
+          {% assign btn_class = "btn--threads" %}
+
+        {% else %}
+          {% assign platform = domain %}
+          {% assign icon = "fas fa-fw fa-external-link-alt" %}
+          {% assign btn_class = "btn--primary" %}
+        {% endif %}
+
+        <a href="{{ syndication_url | escape }}"
+           class="u-syndication btn {{ btn_class }} btn--small"
+           target="_blank"
+           rel="noopener noreferrer"
+           title="Reply via {{ platform }}">
+          <i class="{{ icon }}" aria-hidden="true"></i>
+          <span>See post on {{ platform }}</span>
+        </a>
+
+      {% endfor %}
+
+      {% if syndicate_to contains "bridgy_fed" %}
+      <small>
+        This post is also available directly on the Fediverse. 
+        Search for <a href="https://fed.brid.gy/r/{{ canonical | escape }}" target="_blank" rel="noopener noreferrer">this URL</a> on your client.
+      </small>
+      {% endif %}
+
+    </div>
+  </div>
+</div>

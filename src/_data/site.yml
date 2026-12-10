@@ -1,0 +1,104 @@
+# Site settings carried over from the Jekyll _config.yml.
+# Build settings (permalinks, collections, defaults, markdown) live in eleventy.config.js and the *.11tydata.js files.
+title: Adam Saunders
+email: '&#109;ai&#108;&#116;o&#58;a&#100;&#97;m&#46;m%2Es&#97;u%6Eders&#64;%76a%6Ede&#114;b&#37;&#54;9&#108;t&#46;edu'
+html_email: '&#97;d&#97;m&#46;m&#46;s&#97;u&#110;ders&#64;&#118;ande&#114;bilt&#46;edu'
+description: Adam Saunders is a electrical engineering PhD  student at Vanderbilt University working in medical imaging research.
+twitter_username: AdamSaunders97
+bluesky_username: adamsaunders.net
+mastodon_instance: indieweb.social
+github_username: saundersresearch
+linkedin_username: adamsaunders97
+repository: saundersresearch/saundersresearch.github.io
+minimal_mistakes_skin: dark
+search: true
+url: https://adamsaunders.net
+author:
+  name: Adam Saunders
+  avatar: /assets/images/headshot_square.jpg
+  bio: I am a PhD student at Vanderbilt University researching brain MRI and AI.
+  email: '&#97;d&#97;m&#46;m&#46;s&#97;u&#110;ders&#64;&#118;ande&#114;bilt&#46;edu'
+  uri: https://adamsaunders.net
+  links:
+    - label: GitHub
+      icon: fab fa-github
+      url: https://github.com/saundersresearch
+    - label: LinkedIn
+      icon: fab fa-linkedin
+      url: https://www.linkedin.com/in/adamsaunders97
+    - label: BlueSky
+      icon: fab fa-bluesky
+      url: https://bsky.app/profile/adamsaunders.net
+    - label: Mastodon
+      icon: fab fa-fw fa-mastodon
+      url: https://indieweb.social/@adamsaunders
+    - label: Google Scholar
+      icon: ai ai-google-scholar
+      url: https://scholar.google.com/citations?user=P15oxm0AAAAJ
+    - label: ORCID
+      icon: ai ai-orcid
+      url: https://orcid.org/0000-0003-2912-9759
+    - label: Scopus
+      icon: ai ai-scopus
+      url: https://www.scopus.com/authid/detail.uri?authorId=58325980600
+    - label: Web of Science
+      icon: ai ai-clarivate
+      url: https://www.webofscience.com/wos/author/record/LXA-7727-2024
+    - label: arXiv
+      icon: ai ai-arxiv
+      url: https://arxiv.org/a/saunders_a_1.html
+footer:
+  since: '2022'
+  links:
+    - label: Email
+      icon: fa fa-envelope
+      url: mailto:&#109;ai&#108;&#116;o&#58;a&#100;&#97;m&#46;m%2Es&#97;u%6Eders&#64;%76a%6Ede&#114;b&#37;&#54;9&#108;t&#46;edu
+    - label: LinkedIn
+      icon: fab fa-linkedin
+      url: https://www.linkedin.com/in/adamsaunders97
+    - label: BlueSky
+      icon: fab fa-bluesky
+      url: https://bsky.app/profile/adamsaunders.net
+    - label: GitHub
+      icon: fab fa-github
+      url: https://github.com/saundersresearch
+    - label: Mastodon
+      icon: fab fa-fw fa-mastodon
+      url: https://indieweb.social/@adamsaunders
+atom_feed:
+  hide: false
+social:
+  type: Person
+  name: Adam Saunders
+  links:
+    - https://twitter.com/AdamSaunders97
+    - https://www.linkedin.com/in/adamsaunders97
+lunr:
+  search_within_pages: true
+# Outgoing webmention / syndication targets (was `webmentions:` in the Jekyll
+# _config.yml for jekyll-webmention_io). Used by `syndicate_to:` in the layouts and
+# by scripts/send-webmentions.mjs, which stores each endpoint's response under
+# _data/outgoing.json using the `response_mapping` below.
+webmentions:
+  syndication:
+    mastodon:
+      endpoint: https://brid.gy/publish/mastodon
+      response_mapping:
+        syndication: $.url
+    bluesky:
+      endpoint: https://brid.gy/publish/bluesky
+      response_mapping:
+        syndication: $.url
+    bridgy_fed:
+      endpoint: https://fed.brid.gy
+    indienews:
+      endpoint: https://news.indieweb.org/en
+      response_mapping:
+        syndication: $.url
+# Taxonomy archive settings (read by page__taxonomy.html / tag-list.html / category-list.html)
+tag_archive:
+  type: liquid
+  path: /tags/
+category_archive:
+  type: liquid
+  path: /categories/
