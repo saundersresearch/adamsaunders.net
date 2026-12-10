@@ -23,6 +23,6 @@ export default {
     tags: (data) => asList(data.tags),
     categories: (data) => asList(data.categories || data.category),
     date: (data) => data.page.date,
-    id: (data) => data.page.url.replace(/\/$/, ""),
+    id: (data) => (data.page.url || "").replace(/\/$/, ""),
   },
 };

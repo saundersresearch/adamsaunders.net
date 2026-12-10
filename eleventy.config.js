@@ -88,6 +88,8 @@ export default async function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/feed.xslt.xml": "feed.xslt.xml" });
 
   /* ---------- Collections (same shape as Jekyll's site.posts / site.notes) ---------- */
+  // Drafts from IndieKit have `permalink: false` (no output page, `url` is false): keep them out of every collection
+  const published = (api, glob) => api.getFilteredByGlob(glob).filter((item) => item.url !== false);
   const toDoc = (item) => ({
     ...item.data,
     url: item.url,
@@ -104,16 +106,16 @@ export default async function (eleventyConfig) {
   const byDate = (a, b) => a.date - b.date || a.inputPath.localeCompare(b.inputPath);
   const newestFirst = (items) => items.sort(byDate).reverse();
   eleventyConfig.addCollection("posts", (api) =>
-    newestFirst(api.getFilteredByGlob("src/_posts/*")).map(toDoc),
+    newestFirst(published(api, "src/_posts/*")).map(toDoc),
   );
   eleventyConfig.addCollection("notes", (api) =>
-    newestFirst(api.getFilteredByGlob("src/_notes/*")).map(toDoc),
+    newestFirst(published(api, "src/_notes/*")).map(toDoc),
   );
 
   // Jekyll's site.tags / site.categories: { name: [posts, newest first] }, built from posts only
   const taxonomy = (api, key, singular) => {
     const index = {};
-    const posts = api.getFilteredByGlob("src/_posts/*").sort((a, b) => a.date - b.date);
+    const posts = published(api, "src/_posts/*").sort((a, b) => a.date - b.date);
     for (const item of posts) {
       const raw = item.data[key] ?? item.data[singular] ?? [];
       const names = typeof raw === "string" ? raw.split(/\s+/) : raw;
@@ -127,14 +129,14 @@ export default async function (eleventyConfig) {
 
   // Page lists used by sitemap.xml and the redirect pages (what jekyll-sitemap / jekyll-redirect-from did)
   eleventyConfig.addCollection("htmlPages", (api) =>
-    api.getFilteredByGlob("src/_pages/*").sort((a, b) => a.inputPath.localeCompare(b.inputPath)).map(toDoc),
+    published(api, "src/_pages/*").sort((a, b) => a.inputPath.localeCompare(b.inputPath)).map(toDoc),
   );
   // `redirect_from` entries -> { from, to }, in the order Jekyll generated them (posts, notes, pages)
   eleventyConfig.addCollection("redirects", (api) =>
     [
-      ...api.getFilteredByGlob("src/_posts/*").sort(byDate),
-      ...api.getFilteredByGlob("src/_notes/*").sort(byDate),
-      ...api.getFilteredByGlob("src/_pages/*").sort((a, b) => a.inputPath.localeCompare(b.inputPath)),
+      ...published(api, "src/_posts/*").sort(byDate),
+      ...published(api, "src/_notes/*").sort(byDate),
+      ...published(api, "src/_pages/*").sort((a, b) => a.inputPath.localeCompare(b.inputPath)),
     ].flatMap((item) => [].concat(item.data.redirect_from ?? []).map((from) => ({ from, to: SITE_URL + item.url }))),
   );
 
