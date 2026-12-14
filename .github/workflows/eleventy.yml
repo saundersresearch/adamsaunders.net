@@ -72,6 +72,10 @@ jobs:
       - name: Send webmentions
         run: npm run webmention:send
 
+      # Tell the Superfeedr hub the feeds have updated
+      - name: Ping WebSub hub
+        run: npm run websub:ping
+
       - name: Commit webmention results
         run: |
           git config user.name github-actions

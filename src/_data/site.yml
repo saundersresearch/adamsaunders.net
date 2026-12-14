@@ -13,6 +13,7 @@ repository: saundersresearch/saundersresearch.github.io
 minimal_mistakes_skin: dark
 search: true
 url: https://adamsaunders.net
+websub_hub: https://adamsaunders.superfeedr.com/
 author:
   name: Adam Saunders
   avatar: /assets/images/headshot_square.jpg

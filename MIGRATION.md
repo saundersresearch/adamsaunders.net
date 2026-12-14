@@ -7,7 +7,7 @@
 | `jekyll-webmention_io` (incoming) | webmention.io's browser widget, `src/_includes/webmentions.html` (as on the Jekyll site); head links in `src/_includes/head/custom.html` |
 | `jekyll-webmention_io` (outgoing, syndication) | `scripts/send-webmentions.mjs` (uses `@remy/webmention`); results in `src/_data/outgoing.json`, exposed to pages as `syndication` |
 | minimal-mistakes 4.28.1 (gem) | copied into `src/` (layouts, includes, Sass, `main.min.js`) |
-| `jekyll-feed` | `src/_generated/feed.liquid`, `feed-notes.liquid`, `src/_includes/atom-feed.html` (the same template jekyll-feed ships) |
+| `jekyll-feed` | `src/_generated/feed.liquid`, `feed-notes.liquid`, `src/_includes/atom-feed.html` (jekyll-feed's template, with the generator tag changed to Eleventy) |
 | `jekyll-sitemap` (+ robots.txt) | `src/_generated/sitemap.liquid`, `robots.liquid` |
 | `jekyll-redirect-from` | `redirect_from` front matter -> `redirects` collection -> `redirect-pages.liquid`, `redirects-json.liquid` |
 | `jekyll-include-cache` | plain `include` |

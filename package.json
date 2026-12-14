@@ -13,6 +13,7 @@
     "build": "npm run css && eleventy",
     "start": "npm run css && eleventy --serve",
     "standard-site:fetch": "node scripts/fetch-standard-site.mjs",
+    "websub:ping": "node scripts/ping-hub.mjs",
     "webmention:send": "node scripts/send-webmentions.mjs"
   },
   "devDependencies": {

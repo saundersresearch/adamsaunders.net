@@ -15,6 +15,10 @@
 <link rel="site.standard.document" href="{{ at_uri }}">
 {% endif %}
 
+{% if layout == "h-feed" and site.websub_hub %}
+<link rel="hub" href="{{ site.websub_hub }}">
+{% endif %}
+
 {% if css %}
   {% for css in css %}
     <link rel="stylesheet" href="{{ css | url }}">
