@@ -1136,5 +1136,25 @@
       "status": 201,
       "sent": "2026-12-10T03:47:06.206Z"
     }
+  ],
+  "https://adamsaunders.net/notes/2026/12/17/1797521335/": [
+    {
+      "target": "https://brid.gy/publish/mastodon",
+      "status": 400,
+      "sent": "2026-12-17T15:30:29.129Z",
+      "error": "{\n  \"error\": \"Could not find a Mastodon toot to boost.\",\n  \"parsed\": {\n    \"lang\": \"en\",\n    \"properties\": {\n      \"author\": [\n        \"https://adamsaunders.net/\"\n      ],\n      \"bridgy-omit-link\": [\n        \"maybe\"\n      ],\n      \"content\": [\n        {\n          \"html\": \"\",\n          \"lang\": \"en\",\n          \"value\": \"\"\n        }\n      ],\n      \"published\": [\n        \"2026-12-17T09:28:55-0600\"\n      ],\n      \"repost-of\": [\n        {\n          \"lang\": \"en\",\n          \"properties\": {\n            \"",
+      "attempts": 1
+    },
+    {
+      "target": "https://brid.gy/publish/bluesky",
+      "status": 201,
+      "sent": "2026-12-17T15:30:30.507Z",
+      "syndication": "https://bsky.app/profile/eessiv-bot.bsky.social/post/3n4rejqkzkl2t/reposted-by"
+    },
+    {
+      "target": "https://fed.brid.gy",
+      "status": 202,
+      "sent": "2026-12-17T15:30:30.911Z"
+    }
   ]
 }
