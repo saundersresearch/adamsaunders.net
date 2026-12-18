@@ -1141,9 +1141,9 @@
     {
       "target": "https://brid.gy/publish/mastodon",
       "status": 400,
-      "sent": "2026-12-17T15:30:29.129Z",
+      "sent": "2026-12-18T04:46:37.212Z",
       "error": "{\n  \"error\": \"Could not find a Mastodon toot to boost.\",\n  \"parsed\": {\n    \"lang\": \"en\",\n    \"properties\": {\n      \"author\": [\n        \"https://adamsaunders.net/\"\n      ],\n      \"bridgy-omit-link\": [\n        \"maybe\"\n      ],\n      \"content\": [\n        {\n          \"html\": \"\",\n          \"lang\": \"en\",\n          \"value\": \"\"\n        }\n      ],\n      \"published\": [\n        \"2026-12-17T09:28:55-0600\"\n      ],\n      \"repost-of\": [\n        {\n          \"lang\": \"en\",\n          \"properties\": {\n            \"",
-      "attempts": 1
+      "attempts": 2
     },
     {
       "target": "https://brid.gy/publish/bluesky",
