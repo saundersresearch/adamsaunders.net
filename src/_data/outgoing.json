@@ -1161,16 +1161,16 @@
     {
       "target": "https://brid.gy/publish/mastodon",
       "status": 400,
-      "sent": "2026-12-18T15:17:40.447Z",
+      "sent": "2026-12-19T04:38:46.004Z",
       "error": "{\n  \"error\": \"Could not find a Mastodon toot to boost.\",\n  \"parsed\": {\n    \"lang\": \"en\",\n    \"properties\": {\n      \"author\": [\n        \"https://adamsaunders.net/\"\n      ],\n      \"bridgy-omit-link\": [\n        \"maybe\"\n      ],\n      \"category\": [\n        \"IndieWeb\"\n      ],\n      \"content\": [\n        {\n          \"html\": \"This might be the best xkcd comic yet! Immediately thought of #IndieWeb - everyone should make a personal website!\",\n          \"lang\": \"en\",\n          \"value\": \"This might be the ",
-      "attempts": 1
+      "attempts": 2
     },
     {
       "target": "https://brid.gy/publish/bluesky",
       "status": 400,
-      "sent": "2026-12-18T15:17:41.176Z",
+      "sent": "2026-12-19T04:38:46.716Z",
       "error": "{\n  \"error\": \"object [{'url': 'https://xkcd.com/3338/'}] doesn't look like Bluesky/ATProto\",\n  \"parsed\": {\n    \"lang\": \"en\",\n    \"properties\": {\n      \"author\": [\n        \"https://adamsaunders.net/\"\n      ],\n      \"bridgy-omit-link\": [\n        \"maybe\"\n      ],\n      \"category\": [\n        \"IndieWeb\"\n      ],\n      \"content\": [\n        {\n          \"html\": \"This might be the best xkcd comic yet! Immediately thought of #IndieWeb - everyone should make a personal website!\",\n          \"lang\": \"en\",\n  ",
-      "attempts": 1
+      "attempts": 2
     },
     {
       "target": "https://fed.brid.gy",
